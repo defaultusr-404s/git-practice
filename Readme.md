@@ -10,3 +10,6 @@ I am a BCA student learning programming and software development.
 
 #My goals
 To become a skilled software developer to build useful software products.
+
+#About Me
+I am learning software development and exploring how git works.
